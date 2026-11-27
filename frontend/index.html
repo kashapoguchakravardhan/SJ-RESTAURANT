@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="SJ Restaurant - freshly prepared food, made with care.">
+  <title>SJ Restaurant | Fresh Food, Great Moments</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#home"><span class="brand-mark">SJ</span><span>SJ <b>RESTAURANT</b></span></a>
+    <nav>
+      <a href="#home">Home</a><a href="#menu">Menu</a><a href="#about">About</a><a href="#contact">Contact</a>
+    </nav>
+    <button class="cart-button" id="cart-toggle" aria-label="Open shopping cart">Cart <span id="cart-count">0</span></button>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-content">
+        <p class="eyebrow">GOOD FOOD. GOOD MOOD.</p>
+        <h1>Fresh flavours,<br><em>happy moments.</em></h1>
+        <p class="hero-copy">Discover delicious food made fresh and served with care. Your next favourite meal is waiting.</p>
+        <a class="primary-button" href="#menu">Explore our menu <span>→</span></a>
+        <div class="hero-note"><span class="status-dot"></span> Freshly prepared · Made with care</div>
+      </div>
+      <div class="hero-image" role="img" aria-label="A delicious restaurant meal"></div>
+      <div class="hero-stamp">MADE<br>WITH ♥<br>AT SJ</div>
+    </section>
+
+    <section class="menu-section section-wrap" id="menu">
+      <div class="section-heading">
+        <div><p class="eyebrow">FROM OUR KITCHEN</p><h2>Explore the menu</h2></div>
+        <p>Simple ingredients, bold flavours<br>and something for every craving.</p>
+      </div>
+      <div class="filters" id="filters">
+        <button class="filter active" data-category="All">All items</button>
+        <button class="filter" data-category="Starters">Starters</button>
+        <button class="filter" data-category="Main Course">Main course</button>
+        <button class="filter" data-category="Pizza">Pizza</button>
+        <button class="filter" data-category="Drinks">Drinks</button>
+      </div>
+      <div class="menu-grid" id="menu-grid">
+        <p class="loading">Loading our menu…</p>
+      </div>
+    </section>
+
+    <section class="about-section" id="about">
+      <div class="about-photo"></div>
+      <div class="about-copy">
+        <p class="eyebrow">A LITTLE ABOUT US</p>
+        <h2>Good food brings<br><em>people together.</em></h2>
+        <p>At SJ Restaurant, we believe every meal should feel special. We focus on flavour, freshness and friendly service to make every visit memorable.</p>
+        <a href="#menu" class="text-link">Find your favourite dish <span>→</span></a>
+      </div>
+    </section>
+
+    <section class="contact-section section-wrap" id="contact">
+      <p class="eyebrow">COME SAY HELLO</p>
+      <h2>We'd love to serve you.</h2>
+      <div class="contact-grid">
+        <div><span class="contact-icon">⌖</span><h3>Visit us</h3><p>Add your restaurant address here.</p></div>
+        <div><span class="contact-icon">◷</span><h3>Opening hours</h3><p>Monday – Sunday<br>11:00 AM – 10:00 PM</p></div>
+        <div><span class="contact-icon">✉</span><h3>Get in touch</h3><p>hello@sjrestaurant.example</p></div>
+      </div>
+    </section>
+  </main>
+
+  <footer><a class="brand footer-brand" href="#home"><span class="brand-mark">SJ</span><span>SJ <b>RESTAURANT</b></span></a><p>© <span id="year"></span> SJ Restaurant. Made with care.</p></footer>
+
+  <div class="cart-backdrop" id="cart-backdrop"></div>
+  <aside class="cart-panel" id="cart-panel" aria-label="Shopping cart" aria-hidden="true">
+    <div class="cart-header"><div><p class="eyebrow">YOUR SELECTION</p><h2>Your cart</h2></div><button id="cart-close" class="icon-button" aria-label="Close cart">×</button></div>
+    <div class="cart-items" id="cart-items"><p class="empty-cart">Your cart is empty. Add something delicious!</p></div>
+    <div class="cart-bottom">
+      <div class="total-row"><span>Total</span><strong id="cart-total">₹0</strong></div>
+      <form id="order-form">
+        <label for="customer-name">Your name</label><input id="customer-name" name="customer_name" required maxlength="80" placeholder="Enter your name">
+        <label for="customer-phone">Phone number</label><input id="customer-phone" name="customer_phone" required maxlength="20" placeholder="Enter your phone number">
+        <label for="customer-address">Delivery address</label><textarea id="customer-address" name="customer_address" required maxlength="300" rows="2" placeholder="Enter your delivery address"></textarea>
+        <button class="primary-button checkout-button" type="submit" id="place-order">Place order <span>→</span></button>
+      </form>
+      <p class="cart-message" id="cart-message" role="status"></p>
+    </div>
+  </aside>
+  <script src="script.js"></script>
+</body>
+</html>
